@@ -1,0 +1,71 @@
+# netflix-gpt
+
+- Create React App
+- Configured TailwindCss
+- Header
+- Routing of App
+- Login Form
+- Sign Up Form
+- Form Validations
+- UseRef Hook
+- Firebase SetUp
+- Deploying our app to production
+- Create SignUp User Account (Authentication)
+- Implement Sign In User Api
+- Created Redux Store With UserSlice
+- Implemented Sign Out
+- Update Profile
+- BugFix: Sign Up User DisplayName and Profile picture update
+- BugFix: If the User is not logged in Redirect /browse to login page and vice-versa.
+- Unsubscribed to the onAuthStateChanged callback
+- Add Hardcoded values to the constants file.
+- Register TMDB API & create an app & get access token.
+- Get Data from TMDB Now Playing Movies List API.
+  - Planning for MainContainer
+    - VideoBackground
+    - VideoTitle
+  - SecondaryContainer
+    - MovieList \* n
+      - Cards \* n
+- Custom Hook for Now Playing Movies
+- Create movieSlice
+- Update store with movies data
+- Fetch Data for Trailer Video
+- Update store with Trailer video data
+- Embedded the youtube video and make it autoplay and mute
+- Tailwind classes to make Main container Look Awesome
+- Build Secondary Component
+  - Build MovieList - popular
+    - Build MovieCards \* n
+  - Build MovieList - trending
+- TMDB Image CDN URL
+- Made the browse page amazing with Tailwindcss
+- UsepopularMovies custom hook
+- GPT Search Page
+- GPT Search Bar
+- Multi-Language Feature in our app
+- Get Open AI API Key
+- GPT Search API call
+- fetched gptmoviesSuggestions from TMDB
+- created GptSlice added data
+- Reused MovieList component to make movie suggestion container
+- Memoization
+- Added .env file
+- Added .env file to gitignore
+- Made our Site Responsive
+
+# Features
+
+- Login/Sign Up
+  - Sign In/ Sign Up Form
+  - Redirect to Browse Page
+- Browse (After Autentication)
+  - Header
+  - Main Movie
+    - Trailer in Background
+    - Title and Description
+    - MovieSuggestions
+      - MovieLists \* N
+- Netflix-GPT
+  - SearchBar
+  - Movie Suggestions
